@@ -1,0 +1,15 @@
+# 插曲：策略、归纳与证明 {#tactics-induction-proofs .unnumbered}
+
+{{< include TacticsInductionProofs/_section.qmd >}}
+
+{{< include TacticsInductionProofs/_section-2.qmd >}}
+
+{{< include TacticsInductionProofs/_section-3.qmd >}}
+
+{{< include TacticsInductionProofs/_section-4.qmd >}}
+
+{{< include TacticsInductionProofs/_section-5.qmd >}}
+
+{{< include TacticsInductionProofs/_grind.qmd >}}
+
+{{< include TacticsInductionProofs/_section-6.qmd >}}

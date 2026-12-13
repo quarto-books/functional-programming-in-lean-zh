@@ -1,0 +1,7 @@
+# Lean 函数式编程 {.unnumbered}
+
+*译者：[Oling Cat](https://github.com/OlingCat)，[Qiu233](https://github.com/Qiu233)，[JiechengZhao](https://github.com/JiechengZhao)，[Subfish Zhou](https://github.com/subfish-zhou)*
+
+*版权所有 Microsoft Corporation 2023 和 Lean FRO, LLC 2023–2025*
+
+这是一本关于将 Lean 作为编程语言使用的免费书籍。所有代码示例都使用 Lean 版本 `4.23.0` 进行测试。

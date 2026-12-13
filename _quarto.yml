@@ -1,0 +1,26 @@
+project:
+  type: book
+
+book:
+  title: "Lean 函数式编程"
+  author: "David Thrane Christiansen"
+  chapters:
+    - index.qmd
+    - Introduction.qmd
+    - Acknowledgments.qmd
+    - GettingToKnow.qmd
+    - HelloWorld.qmd
+    - PropsProofsIndexing.qmd
+    - OverloadingAndTypeClasses.qmd
+    - Monads.qmd
+    - FunctorApplicativeMonad.qmd
+    - MonadTransformers.qmd
+    - ProgrammingWithDependentTypes.qmd
+    - TacticsInductionProofs.qmd
+    - ProgrammingProvingPerformance.qmd
+    - NextSteps.qmd
+
+format:
+  html:
+    theme: cosmo
+    toc: true

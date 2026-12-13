@@ -1,0 +1,21 @@
+## 排版约定 {#typographical-conventions}
+
+作为 **输入** 提供给 Lean 的代码示例格式如下：
+
+上面最后一行（以 `#eval` 开头）是指示 Lean 计算答案的命令。Lean 的回复格式如下：
+
+::: {.callout-note title="Output" collapse="false"}
+```text
+8
+```
+:::
+
+Lean 返回的错误消息格式如下：
+
+警告格式如下：
+
+::: {.callout-warning title="Lean Warning" collapse="false"}
+```text
+declaration uses 'sorry'
+```
+:::
