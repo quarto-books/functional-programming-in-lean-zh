@@ -165,6 +165,10 @@ a_tree = Branch("d",
 
 并且它的编号是：
 
+```bash
+$ number(a_tree)
+```
+
 ```
 number(a_tree)
 ```

@@ -83,6 +83,11 @@ def main : IO Unit :=
 
 要检查 `feline` 是否工作，第一步是使用 `lake build` 构建它。 首先，当不带参数调用时，它应该输出从标准输入接收的内容。 检查
 
+```bash
+$ echo "It works!" | lake exe feline
+
+```
+
 ```
 echo "It works!" | lake exe feline
 
@@ -106,6 +111,10 @@ and curl up!
 
 那么命令
 
+```bash
+$ lake exe feline test1.txt test2.txt
+```
+
 ```
 lake exe feline test1.txt test2.txt
 ```
@@ -119,6 +128,11 @@ and curl up!
 ```
 
 最后，`-` 参数应该被适当处理。
+
+```bash
+$ echo "and purr" | lake exe feline test1.txt - test2.txt
+
+```
 
 ```
 echo "and purr" | lake exe feline test1.txt - test2.txt
